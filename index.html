@@ -5452,6 +5452,7 @@ if(nubeLista())setTimeout(()=>sincronizar(),1200);
 
 <script>
 if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{}));
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}
 </script>
 </body>
 </html>
